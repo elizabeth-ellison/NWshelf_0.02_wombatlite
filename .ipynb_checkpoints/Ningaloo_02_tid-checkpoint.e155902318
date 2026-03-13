@@ -1,0 +1,30 @@
+Loading access-om3/2025.08.001-tracers-from-file
+  Loading requirement: access3/tracers-from-file-ycbexjc
+Currently Loaded Modulefiles:
+ 1) access3/tracers-from-file-ycbexjc           5) pbs                    
+ 2) access-om3/2025.08.001-tracers-from-file    6) openmpi/4.1.7-ushgfj4  
+ 3) nco/5.0.5                                  
+ 4) model-tools/mppnccombine-fast/2025.07.000  
+Traceback (most recent call last):
+  File "/g/data/vk83/apps/base_conda/envs/payu-1.1.6/lib/python3.10/shutil.py", line 805, in move
+    os.rename(src, real_dst)
+FileNotFoundError: [Errno 2] No such file or directory: '/scratch/nm03/ee8016/access-om3/work/Ningaloo_wombatlite_02/access-om3.mom6.r.2012-08-01-00000.nc' -> '/scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart005/access-om3.mom6.r.2012-08-01-00000.nc'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/g/data/vk83/apps/base_conda/envs/payu-1.1.6/bin/payu-run", line 10, in <module>
+    sys.exit(runscript())
+  File "/g/data/vk83/apps/base_conda/envs/payu-1.1.6/lib/python3.10/site-packages/payu/subcommands/run_cmd.py", line 135, in runscript
+    expt.archive(force_prune_restarts=run_args.force_prune_restarts)
+  File "/g/data/vk83/apps/base_conda/envs/payu-1.1.6/lib/python3.10/site-packages/payu/experiment.py", line 799, in archive
+    model.archive()
+  File "/g/data/vk83/apps/base_conda/envs/payu-1.1.6/lib/python3.10/site-packages/payu/models/cesm_cmeps.py", line 318, in archive
+    shutil.move(f_src, f_dst)
+  File "/g/data/vk83/apps/base_conda/envs/payu-1.1.6/lib/python3.10/shutil.py", line 825, in move
+    copy_function(src, real_dst)
+  File "/g/data/vk83/apps/base_conda/envs/payu-1.1.6/lib/python3.10/shutil.py", line 434, in copy2
+    copyfile(src, dst, follow_symlinks=follow_symlinks)
+  File "/g/data/vk83/apps/base_conda/envs/payu-1.1.6/lib/python3.10/shutil.py", line 254, in copyfile
+    with open(src, 'rb') as fsrc:
+FileNotFoundError: [Errno 2] No such file or directory: '/scratch/nm03/ee8016/access-om3/work/Ningaloo_wombatlite_02/access-om3.mom6.r.2012-08-01-00000.nc'

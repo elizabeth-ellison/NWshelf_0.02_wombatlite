@@ -1,0 +1,108 @@
+format: yamanifest
+version: 1.0
+---
+work/access-om3.cpl.r.2013-06-01-00000.nc:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/access-om3.cpl.r.2013-06-01-00000.nc
+  hashes:
+    binhash: cbc6d5261ab56c3365c1b851b2089d7a
+    md5: 7e6ecf367227fb0560b742bdacd46e99
+work/access-om3.datm.r.2013-06-01-00000.nc:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/access-om3.datm.r.2013-06-01-00000.nc
+  hashes:
+    binhash: 475182f6f7d43ae6dcb9084f3f86522c
+    md5: baebaf0aa3294275f6b76a50ee25daac
+work/access-om3.drof.r.2013-06-01-00000.nc:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/access-om3.drof.r.2013-06-01-00000.nc
+  hashes:
+    binhash: 21488e193da080b3b2ae933065462965
+    md5: c090287e6baa9ad45a355ff602b52004
+work/access-om3.mom6.r.2013-06-01-00000.nc:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/access-om3.mom6.r.2013-06-01-00000.nc
+  hashes:
+    binhash: 3f48c53cbdc8d547fdd2233cd35832e3
+    md5: 9a0eefc030fae12c5f3460ce6a5708c9
+work/access-om3.mom6.r.2013-06-01-00000_1.nc:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/access-om3.mom6.r.2013-06-01-00000_1.nc
+  hashes:
+    binhash: c2c354ba6b55973432585f2612cd4060
+    md5: 85328f8568406df8503e33aca4bf745b
+work/access-om3.mom6.r.2013-06-01-00000_10.nc:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/access-om3.mom6.r.2013-06-01-00000_10.nc
+  hashes:
+    binhash: 96530df8715b67b151de4f0e60dda6df
+    md5: f0611a02cb1f9a785ec84165c9e365a2
+work/access-om3.mom6.r.2013-06-01-00000_11.nc:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/access-om3.mom6.r.2013-06-01-00000_11.nc
+  hashes:
+    binhash: 1c208420f89efbc14355d7929a56276e
+    md5: 8c41a27832fe5cd3ae50184ed5f59a6a
+work/access-om3.mom6.r.2013-06-01-00000_12.nc:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/access-om3.mom6.r.2013-06-01-00000_12.nc
+  hashes:
+    binhash: cf22446e990741fc8a244ec1d78dde2c
+    md5: 64c0e5d82aa79abcc9f12f7a1363b6d8
+work/access-om3.mom6.r.2013-06-01-00000_2.nc:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/access-om3.mom6.r.2013-06-01-00000_2.nc
+  hashes:
+    binhash: 7a1002f370c6742312a54fadfa3e02c0
+    md5: 1915cbe23cb04d744fb2dd0541e30e8a
+work/access-om3.mom6.r.2013-06-01-00000_3.nc:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/access-om3.mom6.r.2013-06-01-00000_3.nc
+  hashes:
+    binhash: b2669bf6f07ba76782ddd0fcde1d5968
+    md5: 3e8302076a542e209236a996a0e39249
+work/access-om3.mom6.r.2013-06-01-00000_4.nc:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/access-om3.mom6.r.2013-06-01-00000_4.nc
+  hashes:
+    binhash: 1ac8d370ec1f75b7858ed81f08dc42d6
+    md5: 2a57d2e42b3a7d9eb5c566b5ff705633
+work/access-om3.mom6.r.2013-06-01-00000_5.nc:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/access-om3.mom6.r.2013-06-01-00000_5.nc
+  hashes:
+    binhash: fa2e8b8bf505084fc1a7c2e24a1f2120
+    md5: 91cac072aae6cd16db389b692ba36224
+work/access-om3.mom6.r.2013-06-01-00000_6.nc:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/access-om3.mom6.r.2013-06-01-00000_6.nc
+  hashes:
+    binhash: 65bf7ca99a7be5bff9343a80cf6886e5
+    md5: 8308fed26132561a24b6982e85358e8f
+work/access-om3.mom6.r.2013-06-01-00000_7.nc:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/access-om3.mom6.r.2013-06-01-00000_7.nc
+  hashes:
+    binhash: 353a396c8b7a1505f94b35b50e450b1c
+    md5: 27b91e7886f1d7d636a2a140265ae712
+work/access-om3.mom6.r.2013-06-01-00000_8.nc:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/access-om3.mom6.r.2013-06-01-00000_8.nc
+  hashes:
+    binhash: 1565a6cefee39d223d6f0313892e682f
+    md5: df4a8b4e06fa56825abb5b50b6af7edc
+work/access-om3.mom6.r.2013-06-01-00000_9.nc:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/access-om3.mom6.r.2013-06-01-00000_9.nc
+  hashes:
+    binhash: f5540dc211cf41fa79b94bf87899e85b
+    md5: a6769d7ec96bdaea8f5b3dfe965e40f6
+work/ocean_wombatlite_airsea_flux.res.nc:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/ocean_wombatlite_airsea_flux.res.nc
+  hashes:
+    binhash: 52f9684a85062d9786aa175dbf3254e1
+    md5: 973210908981ab3e49a1da9ce30ddc59
+work/rpointer.atm:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/rpointer.atm
+  hashes:
+    binhash: 07fdd10eb0328f49101f1260cb29800d
+    md5: 9de9673bdfc9f71689f02aa69a6b0b6d
+work/rpointer.cpl:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/rpointer.cpl
+  hashes:
+    binhash: c40f1afcd35961e7116db50cd2352a75
+    md5: 62e4bfbf7302aff86a80a51a1c899934
+work/rpointer.ocn:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/rpointer.ocn
+  hashes:
+    binhash: dea7e6a004eab8dd3b0e6ecf026abbd5
+    md5: 92e5d4bf95be9813bf3b0f4ad74443bd
+work/rpointer.rof:
+  fullpath: /scratch/nm03/ee8016/access-om3/archive/Ningaloo_wombatlite_02/restart015/rpointer.rof
+  hashes:
+    binhash: 2681fd2b9f9cffa9a656ff931a11b19a
+    md5: 0affe1d4690868930b705bb76b31b3b2

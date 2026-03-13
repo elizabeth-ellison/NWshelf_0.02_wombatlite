@@ -1,0 +1,44 @@
+Loading access-om3/2025.08.001-tracers-from-file
+  Loading requirement: access3/tracers-from-file-ycbexjc
+Currently Loaded Modulefiles:
+ 1) access3/tracers-from-file-ycbexjc           5) openmpi/5.0.8-g2a54w3  
+ 2) access-om3/2025.08.001-tracers-from-file    6) pbs                    
+ 3) nco/5.0.5                                  
+ 4) model-tools/mppnccombine-fast/2025.07.000  
+payu: error: Thread 0 crashed with error code 132.
+ Error message:
+
+Copying non-collated variables
+[gadi-cpu-bdw-0046:700212:0:700212] Caught signal 4 (Illegal instruction: illegal operand)
+BFD: Dwarf Error: Invalid abstract instance DIE ref.
+BFD: Dwarf Error: Invalid abstract instance DIE ref.
+BFD: Dwarf Error: Invalid abstract instance DIE ref.
+BFD: Dwarf Error: Invalid abstract instance DIE ref.
+BFD: Dwarf Error: Invalid abstract instance DIE ref.
+BFD: Dwarf Error: Invalid abstract instance DIE ref.
+BFD: Dwarf Error: Invalid abstract instance DIE ref.
+BFD: Dwarf Error: Invalid abstract instance DIE ref.
+BFD: Dwarf Error: Invalid abstract instance DIE ref.
+BFD: Dwarf Error: Invalid abstract instance DIE ref.
+BFD: Dwarf Error: Invalid abstract instance DIE ref.
+==== backtrace (tid: 700212) ====
+ 0 0x0000000000012990 __funlockfile()  :0
+ 1 0x000000000031b048 H5T__bit_set()  ???:0
+ 2 0x00000000003181ce H5T_init()  ???:0
+ 3 0x00000000003d2300 H5VL_init_phase2()  ???:0
+ 4 0x00000000000653b3 H5_init_library()  ???:0
+ 5 0x000000000012f045 H5Eset_auto2()  ???:0
+ 6 0x00000000000ba6bc nc4_hdf5_initialize()  ???:0
+ 7 0x00000000000c3adc NC_HDF5_initialize()  ???:0
+ 8 0x0000000000028d08 nc_initialize()  ???:0
+ 9 0x000000000002e27a NC_open()  ???:0
+10 0x000000000002df87 nc_open()  ???:0
+11 0x0000000000405111 main()  ???:0
+12 0x000000000003a7e5 __libc_start_main()  ???:0
+13 0x0000000000404c0e _start()  ???:0
+=================================
+--------------------------------------------------------------------------
+prterun noticed that process rank 0 with PID 700212 on node gadi-cpu-bdw-0046 exited on
+signal 4 (Illegal instruction).
+--------------------------------------------------------------------------
+
